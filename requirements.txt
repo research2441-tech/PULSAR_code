@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+torch>=2.2
+numba>=0.59
+wfdb>=4.1
+matplotlib>=3.8
